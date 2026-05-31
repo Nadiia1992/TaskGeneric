@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Task1/Task1.csproj" Id="87eb0bc5-143b-4fb6-888a-6f06b5fea435" />
+  <Project Path="Task2/Task2.csproj" Id="39595b0d-d442-4e5e-95fe-dd6609dbc95b" />
+  <Project Path="Task4/Task4.csproj" />
+  <Project Path="TaskGeneric/TaskGeneric.csproj" />
+</Solution>
